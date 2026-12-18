@@ -841,6 +841,7 @@ Also, a listed repository should be deprecated if:
 - [House Price Portland](https://github.com/girishkuniyal/Predict-housing-prices-in-Portland) - Predict housing prices in Portland. 
 - [Zillow Prediction](https://github.com/eswar3/Zillow-prediction-models) - Zillow valuation prediction as performed on Kaggle.
 - [Real Estate](https://github.com/denadai2/real-estate-neighborhood-prediction) - Predicting real estate prices from the urban environment.
+- [Tokyo Condo Explorer](https://github.com/japandigitalworks/tokyo-condo-explorer) - Analyzing 78,601 Tokyo condominium transactions (2021-Q2 2026) from Japan MLIT open data with Python; free 1,000-record 2025 sample, analysis code and browser demo.
 
 <a name="realestate-rent"></a>
 **Rental & Leasing**
